@@ -45,7 +45,7 @@ Rest_API_Automation_Project
 ## 👤 Author
 Muhammed Tahir
 QA Engineer | API Automation Learner
-GitHub:https://github.com/MuhammedTahir04
+GitHub: https://github.com/MuhammedTahir04
 
 
 ## ⭐ Acknowledgement
