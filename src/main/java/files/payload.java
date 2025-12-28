@@ -69,4 +69,16 @@ public class payload {
                 "\n" +
                 "}";
     }
+
+    public static String AddBook(String isbn, String aisle)
+    {
+        String payload = "{\n" +
+                "\n" +
+                "\"name\":\"Learn Rest Assured Automation with Java\",\n" +
+                "\"isbn\":\"" + isbn + "\",\n" +
+                "\"aisle\":\"" + aisle + "\",\n" +
+                "\"author\":\"Wicky foe\"\n" +
+                "}";
+        return payload;
+    }
 }

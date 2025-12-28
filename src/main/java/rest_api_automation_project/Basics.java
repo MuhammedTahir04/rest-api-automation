@@ -16,6 +16,7 @@ public class Basics {
         //given - all input details
         //when - Submit the API -resource, http method
         //Then - validate the response
+        //content of the file to String -> content of file can convert into Byte -> Byte data to String
 
         RestAssured.baseURI = "https://rahulshettyacademy.com";
 

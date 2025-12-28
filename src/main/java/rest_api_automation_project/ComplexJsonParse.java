@@ -40,5 +40,18 @@ public class ComplexJsonParse {
             }
         }
 
+        //Verify if Sum of course prices matches with Purchase Amount
+//        int calculatedAmount = 0;
+//        for(int i = 0; i < count; i++) {
+//            int price = js.getInt("courses[" + i + "].price");
+//            int copies = js.getInt("courses[" + i + "].copies");
+//            calculatedAmount = calculatedAmount + (price * copies);
+//        }
+//        System.out.println("Calcuated Total Amount: " + calculatedAmount);
+//        if (calculatedAmount == totalAmount){
+//            System.out.println("PASS: Calculated amount matches the Purchase Amount");
+//        } else {
+//            System.out.println("FAIL: Calculated amount does not matches with the Purchase Amount");
+//        }
     }
 }
